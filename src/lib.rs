@@ -29,7 +29,6 @@ pub mod types;
 
 mod abi_value;
 pub mod actions;
-#[cfg(feature = "client")]
 pub mod clients;
 mod consts;
 mod error;
@@ -37,9 +36,9 @@ mod error;
 mod http;
 mod prelude;
 
+pub use clients::exchange::responses::ExchangeResponse;
 #[cfg(feature = "client")]
 pub use clients::{
-    exchange::responses::ExchangeResponse,
     info::{self, InfoClient},
     ExchangeClient,
 };
